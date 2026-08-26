@@ -112,7 +112,18 @@ export const mockAssets: ImageAsset[] = [
 
   {
     id: '11',
-    url: import.meta.env.BASE_URL + 'imagenes/logo.png',
+    url: import.meta.env.BASE_URL + 'imagenes/Clean&life_LOGO.png',
+    title: 'Social Media Logos',
+    author: 'Logo PNG',
+    tags: ['Logos'],
+    downloads: 3210,
+    likes: 1540,
+    aspectRatio: 'portrait',
+  },
+
+  {
+    id: '12',
+    url: import.meta.env.BASE_URL + 'imagenes/Clean&life_LOGO.png',
     title: 'Social Media Logos',
     author: 'Logo PNG',
     tags: ['Logos'],
